@@ -1,16 +1,17 @@
-# Projet 2cp
+# Captain-Earth 🌍
 
-A new Flutter project.
+**Captain-Earth** is our **second multidisciplinary project**, an **educational game for children** designed to raise awareness about **environment preservation**. The game was developed using **Flutter** to create an engaging and interactive experience.
 
-## Getting Started
+## Project Overview
+The game allows kids to:
+- Learn about environmental challenges in a fun and interactive way
+- Complete tasks and mini-games focused on recycling, energy saving, and protecting nature
+- Track progress and earn rewards, encouraging learning through play
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+- **Frontend / Game Development:** Flutter
+- **Programming Language:** Dart
+- **Supported Platforms:** Android & iOS (cross-platform)
+- 
+## Team Collaboration
+This project was developed collaboratively with a team of 5 as part of our final-year multidisciplinary projects.  
