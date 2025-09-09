@@ -12,6 +12,6 @@ The game allows kids to:
 - **Frontend / Game Development:** Flutter
 - **Programming Language:** Dart
 - **Supported Platforms:** Android & iOS (cross-platform)
-- 
+  
 ## Team Collaboration
 This project was developed collaboratively with a team of 5 as part of our final-year multidisciplinary projects.  
